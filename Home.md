@@ -1,0 +1,1 @@
+Wiki for the PC game "Potion Shop: Gone Astray"
